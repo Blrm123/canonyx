@@ -1,0 +1,2 @@
+{"prediction": "RPM detected", "confidence": 0.98, "severity": "HIGH", "timestamp": "2026-04-19T07:03:28.741404"}
+{"prediction": "RPM spoofing detected and mitigated", "confidence": 0.98, "severity": "HIGH", "timestamp": "2026-04-19T07:08:03.860586"}
